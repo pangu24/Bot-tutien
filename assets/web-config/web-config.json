@@ -1,0 +1,64 @@
+{
+  "prObjects": [
+    {
+      "ten": "Phạm Văn Tám",
+      "idZalo": "-1",
+      "noiDung": "Autosend Tổng",
+      "hinhAnh": [
+        "dqtbot.jpg"
+      ],
+      "video": [],
+      "link": {},
+      "thoiGianGui": [
+        "03:00",
+        "05:00",
+        "08:00",
+        "10:00",
+        "13:00",
+        "14:40",
+        "16:00",
+        "19:00",
+        "22:00"
+      ],
+      "customContent": {
+        "6206209960966272896": {
+          "noiDung": "Key vàng Không phải admin game mọi vấn đề liên quan đến game vui lòng ib key bạc Ngojc",
+          "hinhAnh": [],
+          "video": []
+        },
+        "4373007278127828240": {
+          "noiDung": "",
+          "hinhAnh": [],
+          "video": []
+        }
+      }
+    }
+  ],
+  "selectedGroups": {
+    "7780839399663256553": {
+      "name": "VietSub ..."
+    },
+    "6415000904913226772": {
+      "name": "VietSub And Animation"
+    },
+    "2563622096039699329": {
+      "name": "VietSub SMP Quản Lý"
+    },
+    "1302493491004297729": {
+      "name": "Tét cày tóp"
+    },
+    "809515407941034793": {
+      "name": "Chợ Tổng Hợp"
+    },
+    "7018598706503603573": {
+      "name": "CỘNG ĐỒNG HOẠT HÌNH"
+    },
+    "2432907925264511441": {
+      "name": "Seikai Và Các Đồng Bọn"
+    },
+    "8183183381019865730": {
+      "name": "Nhóm SMP anh tiểu nhất Bạch"
+    }
+  },
+  "selectedFriends": {}
+}

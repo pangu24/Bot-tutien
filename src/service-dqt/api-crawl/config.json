@@ -1,0 +1,11 @@
+{
+  "soundcloud": {
+    "clientId": "MHDG7vIKasWstY0FaB07rK5WUoUjjCDC",
+    "lastUpdate": "2025-10-17T14:36:27.153Z"
+  },
+  "zingmp3": {
+    "apiKey": "X5BM3w8N7MKozC0B85o4KMlzLZKhV00y",
+    "secretKey": "acOrvUS15XRW2o9JksiK1KgQ6Vbds8ZW",
+    "version": "1.11.13"
+  }
+}

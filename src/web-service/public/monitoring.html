@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Monitoring - Bot Zalo</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="/styles/body.css">
+    <link rel="stylesheet" href="/styles/footer.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .monitoring-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .metric-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-left: 4px solid #007bff;
+        }
+        
+        .metric-card h3 {
+            margin: 0 0 15px 0;
+            color: #333;
+            font-size: 18px;
+        }
+        
+        .metric-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        
+        .metric-chart {
+            height: 200px;
+            margin-top: 15px;
+        }
+        
+        .process-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        .process-table th,
+        .process-table td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .process-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+        }
+
+        .stats-list {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .stats-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 12px;
+            margin: 4px 0;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            border-left: 3px solid #007bff;
+        }
+
+        .stats-item:hover {
+            background-color: #e9ecef;
+        }
+
+        .stats-label {
+            font-weight: 500;
+            color: #495057;
+        }
+
+        .stats-value {
+            font-weight: bold;
+            color: #007bff;
+        }
+        
+        .kill-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        
+        .kill-btn:hover {
+            background: #c82333;
+        }
+        
+        .status-indicator {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        
+        .status-running {
+            background-color: #28a745;
+        }
+        
+        .status-stopped {
+            background-color: #dc3545;
+        }
+        
+        .system-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        
+        .system-info h4 {
+            margin: 0 0 10px 0;
+            color: #495057;
+        }
+        
+        .system-info p {
+            margin: 5px 0;
+            color: #6c757d;
+        }
+        
+        .refresh-btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        
+        .refresh-btn:hover {
+            background: #0056b3;
+        }
+        
+        .last-update {
+            text-align: right;
+            color: #6c757d;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔍 System Monitoring</h1>
+        <nav>
+            <a href="/dashboard.html">Dashboard</a>
+            <a href="/groups.html">Groups</a>
+            <a href="/commands.html">Commands</a>
+            <a href="/monitoring.html" class="active">Monitoring</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </div>
+
+    <div class="body">
+        <div class="monitoring-container">
+            <!-- System Metrics -->
+            <div class="metric-card">
+                <h3>📊 CPU Usage</h3>
+                <div class="metric-value" id="cpu-current">0%</div>
+                <canvas id="cpu-chart" class="metric-chart"></canvas>
+            </div>
+
+            <div class="metric-card">
+                <h3>💾 Memory Usage</h3>
+                <div class="metric-value" id="memory-current">0%</div>
+                <canvas id="memory-chart" class="metric-chart"></canvas>
+            </div>
+
+            <div class="metric-card">
+                <h3>🤖 Bot Usage (24h)</h3>
+                <div class="metric-value" id="bot-usage-current">0%</div>
+                <canvas id="bot-usage-chart" class="metric-chart"></canvas>
+            </div>
+
+            <div class="metric-card">
+                <h3>🎨 Stickers Created (24h)</h3>
+                <div class="metric-value" id="sticker-current">0</div>
+                <div class="metric-value" style="font-size: 16px; color: #6c757d;">Total: <span id="sticker-total">0</span></div>
+                <canvas id="sticker-chart" class="metric-chart"></canvas>
+            </div>
+
+            <div class="metric-card">
+                <h3>🌐 Cloudflare Requests (24h)</h3>
+                <div class="metric-value" id="cloudflare-current">0</div>
+                <div class="metric-value" style="font-size: 16px; color: #6c757d;">Total: <span id="cloudflare-total">0</span></div>
+                <canvas id="cloudflare-chart" class="metric-chart"></canvas>
+            </div>
+
+            <!-- Cloudflare Statistics -->
+            <div class="metric-card" style="grid-column: 1 / -1;">
+                <h3>🌐 Cloudflare Statistics</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                    <div>
+                        <h4>📍 Top Countries</h4>
+                        <div id="cloudflare-countries" class="stats-list"></div>
+                    </div>
+                    <div>
+                        <h4>🌍 Top Browsers</h4>
+                        <div id="cloudflare-browsers" class="stats-list"></div>
+                    </div>
+                    <div>
+                        <h4>💻 Operating Systems</h4>
+                        <div id="cloudflare-os" class="stats-list"></div>
+                    </div>
+                    <div>
+                        <h4>🔗 Top Referrers</h4>
+                        <div id="cloudflare-referrers" class="stats-list"></div>
+                    </div>
+                    <div>
+                        <h4>📊 Status Codes</h4>
+                        <div id="cloudflare-status" class="stats-list"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Processes -->
+            <div class="metric-card" style="grid-column: 1 / -1;">
+                <h3>⚙️ Bot Processes</h3>
+                <table class="process-table" id="process-table">
+                    <thead>
+                        <tr>
+                            <th>PID</th>
+                            <th>Name</th>
+                            <th>CPU %</th>
+                            <th>Memory %</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="process-tbody">
+                        <tr>
+                            <td colspan="6" style="text-align: center;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- System Information -->
+            <div class="metric-card" style="grid-column: 1 / -1;">
+                <h3>ℹ️ System Information</h3>
+                <div class="system-info" id="system-info">
+                    <p>Loading system information...</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="refresh-btn" onclick="refreshData()">🔄 Refresh Data</button>
+        <div class="last-update" id="last-update">Last update: Never</div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 Bot Zalo - System Monitoring Dashboard</p>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        const socket = io();
+        let charts = {};
+
+        // Initialize charts
+        function initCharts() {
+            // CPU Chart
+            const cpuCtx = document.getElementById('cpu-chart').getContext('2d');
+            charts.cpu = new Chart(cpuCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'CPU Usage %',
+                        data: [],
+                        borderColor: '#007bff',
+                        backgroundColor: 'rgba(0, 123, 255, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    }
+                }
+            });
+
+            // Memory Chart
+            const memoryCtx = document.getElementById('memory-chart').getContext('2d');
+            charts.memory = new Chart(memoryCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Memory Usage %',
+                        data: [],
+                        borderColor: '#28a745',
+                        backgroundColor: 'rgba(40, 167, 69, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    }
+                }
+            });
+
+            // Bot Usage Chart
+            const botUsageCtx = document.getElementById('bot-usage-chart').getContext('2d');
+            charts.botUsage = new Chart(botUsageCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Bot Usage %',
+                        data: [],
+                        borderColor: '#ffc107',
+                        backgroundColor: 'rgba(255, 193, 7, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    }
+                }
+            });
+
+            // Sticker Chart
+            const stickerCtx = document.getElementById('sticker-chart').getContext('2d');
+            charts.sticker = new Chart(stickerCtx, {
+                type: 'bar',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Stickers Created',
+                        data: [],
+                        backgroundColor: 'rgba(220, 53, 69, 0.8)',
+                        borderColor: '#dc3545',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+
+            // Cloudflare Chart
+            const cloudflareCtx = document.getElementById('cloudflare-chart').getContext('2d');
+            charts.cloudflare = new Chart(cloudflareCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'Cloudflare Requests',
+                        data: [],
+                        borderColor: '#17a2b8',
+                        backgroundColor: 'rgba(23, 162, 184, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        }
+
+        // Update charts with data
+        function updateCharts(data) {
+            // Update CPU chart
+            if (data.cpu && data.cpu.history) {
+                const cpuLabels = data.cpu.history.map(item => {
+                    return new Date(item.timestamp).toLocaleTimeString();
+                });
+                const cpuData = data.cpu.history.map(item => item.value);
+                
+                charts.cpu.data.labels = cpuLabels;
+                charts.cpu.data.datasets[0].data = cpuData;
+                charts.cpu.update();
+                
+                document.getElementById('cpu-current').textContent = data.cpu.current.toFixed(1) + '%';
+            }
+
+            // Update Memory chart
+            if (data.memory && data.memory.history) {
+                const memoryLabels = data.memory.history.map(item => {
+                    return new Date(item.timestamp).toLocaleTimeString();
+                });
+                const memoryData = data.memory.history.map(item => item.value);
+                
+                charts.memory.data.labels = memoryLabels;
+                charts.memory.data.datasets[0].data = memoryData;
+                charts.memory.update();
+                
+                document.getElementById('memory-current').textContent = data.memory.current.toFixed(1) + '%';
+            }
+
+            // Update Bot Usage chart
+            if (data.bot_usage && data.bot_usage.history) {
+                const usageLabels = data.bot_usage.history.map(item => {
+                    return new Date(item.timestamp).toLocaleTimeString();
+                });
+                const usageData = data.bot_usage.history.map(item => item.value);
+                
+                charts.botUsage.data.labels = usageLabels;
+                charts.botUsage.data.datasets[0].data = usageData;
+                charts.botUsage.update();
+                
+                document.getElementById('bot-usage-current').textContent = data.bot_usage.current.toFixed(1) + '%';
+            }
+
+            // Update Sticker chart
+            if (data.stickerStats24h && data.stickerStats24h.history) {
+                const stickerLabels = data.stickerStats24h.history.map(item => {
+                    return new Date(item.timestamp).toLocaleTimeString();
+                });
+                const stickerData = data.stickerStats24h.history.map(item => item.value);
+                
+                charts.sticker.data.labels = stickerLabels;
+                charts.sticker.data.datasets[0].data = stickerData;
+                charts.sticker.update();
+                
+                document.getElementById('sticker-current').textContent = data.stickerStats24h.current;
+                document.getElementById('sticker-total').textContent = data.stickerStats24h.totalCreated;
+            }
+
+            // Update Cloudflare chart
+            if (data.cloudflareStats24h && data.cloudflareStats24h.history) {
+                const cloudflareLabels = data.cloudflareStats24h.history.map(item => {
+                    return new Date(item.timestamp).toLocaleTimeString();
+                });
+                const cloudflareData = data.cloudflareStats24h.history.map(item => item.value);
+                
+                charts.cloudflare.data.labels = cloudflareLabels;
+                charts.cloudflare.data.datasets[0].data = cloudflareData;
+                charts.cloudflare.update();
+                
+                document.getElementById('cloudflare-current').textContent = data.cloudflareStats24h.current;
+                document.getElementById('cloudflare-total').textContent = data.cloudflareStats24h.totalRequests;
+            }
+        }
+
+        // Update Cloudflare statistics
+        function updateCloudflareStats(data) {
+            // Update countries
+            const countriesDiv = document.getElementById('cloudflare-countries');
+            countriesDiv.innerHTML = '';
+            const sortedCountries = Object.entries(data.countries || {})
+                .sort(([,a], [,b]) => b - a)
+                .slice(0, 10);
+            sortedCountries.forEach(([country, count]) => {
+                const item = document.createElement('div');
+                item.className = 'stats-item';
+                item.innerHTML = `
+                    <span class="stats-label">${country}</span>
+                    <span class="stats-value">${count}</span>
+                `;
+                countriesDiv.appendChild(item);
+            });
+
+            // Update browsers
+            const browsersDiv = document.getElementById('cloudflare-browsers');
+            browsersDiv.innerHTML = '';
+            const sortedBrowsers = Object.entries(data.browsers || {})
+                .sort(([,a], [,b]) => b - a)
+                .slice(0, 10);
+            sortedBrowsers.forEach(([browser, count]) => {
+                const item = document.createElement('div');
+                item.className = 'stats-item';
+                item.innerHTML = `
+                    <span class="stats-label">${browser}</span>
+                    <span class="stats-value">${count}</span>
+                `;
+                browsersDiv.appendChild(item);
+            });
+
+            // Update OS
+            const osDiv = document.getElementById('cloudflare-os');
+            osDiv.innerHTML = '';
+            const sortedOS = Object.entries(data.operatingSystems || {})
+                .sort(([,a], [,b]) => b - a)
+                .slice(0, 10);
+            sortedOS.forEach(([os, count]) => {
+                const item = document.createElement('div');
+                item.className = 'stats-item';
+                item.innerHTML = `
+                    <span class="stats-label">${os}</span>
+                    <span class="stats-value">${count}</span>
+                `;
+                osDiv.appendChild(item);
+            });
+
+            // Update referrers
+            const referrersDiv = document.getElementById('cloudflare-referrers');
+            referrersDiv.innerHTML = '';
+            const sortedReferrers = Object.entries(data.referrers || {})
+                .sort(([,a], [,b]) => b - a)
+                .slice(0, 10);
+            sortedReferrers.forEach(([referrer, count]) => {
+                const item = document.createElement('div');
+                item.className = 'stats-item';
+                item.innerHTML = `
+                    <span class="stats-label">${referrer.length > 30 ? referrer.substring(0, 30) + '...' : referrer}</span>
+                    <span class="stats-value">${count}</span>
+                `;
+                referrersDiv.appendChild(item);
+            });
+
+            // Update status codes
+            const statusDiv = document.getElementById('cloudflare-status');
+            statusDiv.innerHTML = '';
+            const sortedStatus = Object.entries(data.statusCodes || {})
+                .sort(([,a], [,b]) => b - a)
+                .slice(0, 10);
+            sortedStatus.forEach(([status, count]) => {
+                const item = document.createElement('div');
+                item.className = 'stats-item';
+                item.innerHTML = `
+                    <span class="stats-label">${status}</span>
+                    <span class="stats-value">${count}</span>
+                `;
+                statusDiv.appendChild(item);
+            });
+        }
+
+        // Update process table
+        function updateProcessTable(processes) {
+            const tbody = document.getElementById('process-tbody');
+            tbody.innerHTML = '';
+
+            if (processes.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="6" style="text-align: center;">No processes found</td></tr>';
+                return;
+            }
+
+            processes.forEach(process => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${process.pid}</td>
+                    <td>${process.name}</td>
+                    <td>${process.cpu_percent.toFixed(1)}%</td>
+                    <td>${process.memory_percent.toFixed(1)}%</td>
+                    <td>
+                        <span class="status-indicator status-${process.status}"></span>
+                        ${process.status}
+                    </td>
+                    <td>
+                        <button class="kill-btn" onclick="killProcess(${process.pid})">
+                            Kill
+                        </button>
+                    </td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        // Update system information
+        function updateSystemInfo(systemInfo) {
+            const infoDiv = document.getElementById('system-info');
+            infoDiv.innerHTML = `
+                <h4>Platform Information</h4>
+                <p><strong>Platform:</strong> ${systemInfo.platform}</p>
+                <p><strong>Architecture:</strong> ${systemInfo.arch}</p>
+                <p><strong>CPUs:</strong> ${systemInfo.cpus}</p>
+                <p><strong>Hostname:</strong> ${systemInfo.hostname}</p>
+                <p><strong>Node Version:</strong> ${systemInfo.nodeVersion}</p>
+                <p><strong>Uptime:</strong> ${Math.floor(systemInfo.uptime / 3600)} hours</p>
+                <p><strong>Process ID:</strong> ${systemInfo.pid}</p>
+            `;
+        }
+
+        // Kill process
+        function killProcess(pid) {
+            if (confirm(`Are you sure you want to kill process ${pid}?`)) {
+                fetch(`/api/system/process/${pid}/kill`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${localStorage.getItem('token')}`
+                    }
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('Process killed successfully');
+                        refreshData();
+                    } else {
+                        alert('Failed to kill process: ' + data.message);
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Error killing process');
+                });
+            }
+        }
+
+        // Refresh all data
+        function refreshData() {
+            socket.emit('getSystemMetrics');
+            socket.emit('getSystemProcesses');
+            socket.emit('getBotUsage');
+            socket.emit('getStickerStats');
+            socket.emit('getCloudflareStats');
+        }
+
+        // Socket event handlers
+        socket.on('systemMetrics', (data) => {
+            updateCharts(data);
+            updateSystemInfo(data.systemInfo);
+            document.getElementById('last-update').textContent = 
+                `Last update: ${new Date(data.lastUpdate).toLocaleString()}`;
+        });
+
+        socket.on('systemProcesses', (data) => {
+            updateProcessTable(data);
+        });
+
+        socket.on('botUsage', (data) => {
+            updateCharts({ bot_usage: data });
+        });
+
+        socket.on('stickerStats', (data) => {
+            updateCharts({ stickerStats24h: data });
+        });
+
+        socket.on('cloudflareStats', (data) => {
+            updateCharts({ cloudflareStats24h: data });
+            updateCloudflareStats(data);
+        });
+
+        socket.on('systemMetricsUpdate', (data) => {
+            updateCharts(data);
+            updateSystemInfo(data.systemInfo);
+            document.getElementById('last-update').textContent = 
+                `Last update: ${new Date(data.lastUpdate).toLocaleString()}`;
+        });
+
+        socket.on('error', (error) => {
+            console.error('Socket error:', error);
+            alert('Error: ' + error.message);
+        });
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            initCharts();
+            refreshData();
+            
+            // Auto-refresh every 30 seconds
+            setInterval(refreshData, 30000);
+        });
+    </script>
+</body>
+</html>

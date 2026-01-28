@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Đăng nhập - Zalo Bot Control Panel</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="stylesheet" href="/styles/header.css" />
+    <link rel="stylesheet" href="/styles/body.css" />
+    <link rel="stylesheet" href="/styles/footer.css" />
+  </head>
+  <body>
+    <main>
+      <div class="grid-container" style="justify-content:center;">
+        <div class="grid-item" style="max-width:420px; width:100%; margin: 40px auto;">
+          <h2 style="text-align:center;">Đăng nhập</h2>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <input id="username" type="text" placeholder="Tên đăng nhập" style="padding:10px; border-radius:8px; border:1px solid #ccc;">
+            <input id="password" type="password" placeholder="Mật khẩu" style="padding:10px; border-radius:8px; border:1px solid #ccc;">
+            <button id="loginBtn" style="padding:10px; border:none; border-radius:8px; background:#1877f2; color:#fff; cursor:pointer;">Đăng nhập</button>
+            <div id="loginStatus" style="color:#000"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="/scripts/login.js"></script>
+  </body>
+  </html>
+
+

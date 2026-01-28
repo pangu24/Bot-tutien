@@ -1,0 +1,29 @@
+{
+  "1359636296967605960": {
+    "nameGroup": "Dev Comunity VN 🇻🇳",
+    "adminList": {},
+    "superAdminList": {},
+    "muteList": {},
+    "whileList": {},
+    "activeBot": false,
+    "activeGame": false,
+    "welcomeGroup": false,
+    "byeGroup": false,
+    "antiSpam": false,
+    "filterBadWords": false,
+    "removeLinks": false,
+    "learnEnabled": false,
+    "replyEnabled": false,
+    "onlyText": false,
+    "memberApprove": false,
+    "antiNude": false,
+    "antiUndo": false,
+    "sendTask": false,
+    "createKickImage": false,
+    "createBlockImage": false,
+    "enableVideoSticker": false,
+    "whiteList": {},
+    "youtubeNotificationChannels": {},
+    "youtubeNotificationEnabled": false
+  }
+}

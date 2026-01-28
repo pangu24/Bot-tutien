@@ -1,0 +1,6210 @@
+{
+  "nongtrai": {
+    "1": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1739128330269,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1739128330269,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1739128330269,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1739128330269,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "baohkt1": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1754937611263,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1754937611263,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1754937611263,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1754937611263,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "depzai": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756101959507,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756101959507,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756101959507,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756101959507,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "vodao": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756108230710,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756108230710,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756108230710,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756108230710,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "meoxanh": {
+      "bag": {
+        "W1": 6,
+        "S1": 2
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 10,
+          "lastWateredAt": 1756184274337,
+          "status": "Thiếu nước",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 10,
+          "lastWateredAt": 1756184274337,
+          "status": "Thiếu nước",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 10,
+          "lastWateredAt": 1756184343245,
+          "status": "Thiếu nước",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 10,
+          "lastWateredAt": 1756184391303,
+          "status": "Thiếu nước",
+          "fertilized": []
+        }
+      ]
+    },
+    "baonguyen48664": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756127995281,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756127995281,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756127995281,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756127995281,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "tieungocngoc": {
+      "bag": {
+        "SF1": 2
+      },
+      "plots": [
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1756698616224,
+          "waterLevel": 100,
+          "lastWateredAt": 1756702783073,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756132489476,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756132489476,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1756132489476,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "Natsumi": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979092842,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979092842,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979092842,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979092842,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "hathanhnguyet": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979103494,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979103494,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979103494,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1756979103494,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "Khang": {
+      "bag": {
+        "S1": 67,
+        "W1": 67,
+        "X1": 134,
+        "SF1": 134,
+        "MF1": 134,
+        "F1": 134
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001368,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759530001369,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759800540282,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759800545688,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759800551114,
+          "status": "Đất tốt",
+          "fertilized": null
+        }
+      ]
+    },
+    "bruhhh": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757485088760,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757485088760,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757485088760,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757485088760,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "xitrun": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1757509075310,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1757509075310,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1757509075310,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1757509075310,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "heoquay": {
+      "bag": {
+        "W1": 751,
+        "S1": 991,
+        "X1": 1854,
+        "F1": 989,
+        "MF1": 1016,
+        "SF1": 991,
+        "X1_TP": 360
+      },
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758378462435,
+          "waterLevel": 100,
+          "lastWateredAt": 1758378455964,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "kcluomg": {
+      "bag": {
+        "X1_TP": 10647,
+        "SF1": 1035248,
+        "W1": 1032003,
+        "MF1": 1035319,
+        "F1": 1035254,
+        "X1": 1023938,
+        "S1": 1061
+      },
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976066.912,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733918,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.336,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.336,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.336,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.336,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.576,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976067.8,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.024,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.224,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.464,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.464,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.464,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.464,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.464,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.664,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976068.888,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.128,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.328,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.552,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.776,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.776,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.776,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.976,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976069.976,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.216,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.416,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.416,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.64,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.88,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976070.88,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.08,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760172976071.304,
+          "waterLevel": 70,
+          "lastWateredAt": 1760171733919,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "deptrai": {
+      "bag": {
+        "N1_TP": 1,
+        "X1_TP": 1,
+        "T1_TP": 1,
+        "T2_TP": 1
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757853495634,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757853495634,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757853495634,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1757853495634,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "notetebruh123": {
+      "bag": {
+        "F1": 3,
+        "W1": 30,
+        "S1": 30
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758260623328,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "xuandinh43": {
+      "bag": {
+        "S1": 1422,
+        "SF1": 1116,
+        "MF1": 1114,
+        "F1": 1114,
+        "W1": 1504,
+        "X1": 1145,
+        "N1": 1857
+      },
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.528,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.752,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.752,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425903.952,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.192,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.416,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.416,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.416,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1760051425904.616,
+          "waterLevel": 0,
+          "lastWateredAt": 1760060888171,
+          "status": "Khô cằn",
+          "fertilized": [
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "huy": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758035930392,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758035930392,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758035930392,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758035930392,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "danh": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758201186904,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758201186904,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758201186904,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758201186904,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "rei14": {
+      "bag": {
+        "D1": 20,
+        "W1": 850,
+        "H3": 10,
+        "S1": 890,
+        "N1": 760,
+        "N1_TP": 40
+      },
+      "plots": [
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758889098413,
+          "waterLevel": 100,
+          "lastWateredAt": 1758889086419,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "vodanh": {
+      "bag": {
+        "W1": 90,
+        "S1": 11,
+        "SF1": 96,
+        "X1": 97
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758431706391,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758420976558,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758420976558,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758420976558,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "bilo": {
+      "bag": {
+        "MF1": 815,
+        "S1": 79,
+        "SF1": 953,
+        "H3": 847,
+        "W1": 682,
+        "F1": 810
+      },
+      "plots": [
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.4,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.68,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058494.98,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.064,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1758797058495.344,
+          "waterLevel": 0,
+          "lastWateredAt": 1758792784937,
+          "status": "Khô cằn",
+          "fertilized": [
+            "FERTILIZER",
+            "SUPER_FERTILIZER",
+            "MEDIUM_FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "tngockk": {
+      "bag": {
+        "N1": 77,
+        "SF1": 77,
+        "N1_TP": 3
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 60,
+          "lastWateredAt": 1758276864034,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 60,
+          "lastWateredAt": 1758276864034,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 60,
+          "lastWateredAt": 1758276864034,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 60,
+          "lastWateredAt": 1758276864034,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291089500,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291100303,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291104266,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291109406,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.2,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291113098,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291116021,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291119078,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291123856,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291131717,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291177757,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291183011,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291186683,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291189811,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291197339,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291208551,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291213697,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "NHO",
+          "plantedAt": 1758286342905.6,
+          "waterLevel": 100,
+          "lastWateredAt": 1758291219549,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "minh2012": {
+      "bag": {
+        "D1": 96,
+        "S1": 199901,
+        "W1": 67,
+        "SF1": 116,
+        "X1": 120,
+        "F1": 9970,
+        "MF1": 970,
+        "X1_TP": 30
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758452459991,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "quan": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758284337193,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758284337193,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758284337193,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758284337193,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "mine": {
+      "bag": {
+        "S1": 2000,
+        "W1": 2824
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758352046126,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758372081536,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758372269907,
+          "status": "Khô cằn",
+          "fertilized": null
+        }
+      ]
+    },
+    "pham": {
+      "bag": {
+        "SF1": 52,
+        "MF1": 3,
+        "F1": 130,
+        "S1": 28,
+        "X1": 6,
+        "H3": 82,
+        "W1": 52
+      },
+      "plots": [
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159042.7,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.184,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.364,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.364,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.448,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.848,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.848,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.848,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.848,
+          "waterLevel": 70,
+          "lastWateredAt": 1760131908755,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760136159043.848,
+          "waterLevel": 100,
+          "lastWateredAt": 1760142656980,
+          "status": "Đất tốt",
+          "fertilized": [
+            "FERTILIZER",
+            "MEDIUM_FERTILIZER",
+            "SUPER_FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "Hiendo": {
+      "bag": {
+        "H3": 93,
+        "H3_TP": 4,
+        "SF1": 959,
+        "S1": 55,
+        "X1": 18,
+        "W1": 99962
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1758502992843,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "ronaldo": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758369507895,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758369507895,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758369507895,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758369507895,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "baohkt": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758380744659,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758380744659,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758380744659,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758380744659,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "hauhocvann": {
+      "bag": {
+        "T2": 30
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758428775561,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758428775561,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758428775561,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758428775561,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "Tuan": {
+      "bag": {
+        "X1": 10
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758432589830,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758432589830,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758432589830,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1758432589830,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "tendangky": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436297613,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436297613,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436297613,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436297613,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436324592,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436333718,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436337313,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436343470,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436349764,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436355847,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436362007,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436366920,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436370243,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436375371,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436378690,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436384362,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436387966,
+          "status": "Đất tốt",
+          "fertilized": null
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1758442178723,
+          "waterLevel": 60,
+          "lastWateredAt": 1758436407630,
+          "status": "Đất tốt",
+          "fertilized": null
+        }
+      ]
+    },
+    "quocbao": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758721074799,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758721074799,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758721074799,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1758721074799,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "Tien": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759744657632,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759744657632,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759744657632,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759744657632,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "Ba": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759742994535.4,
+          "waterLevel": 80,
+          "lastWateredAt": 1759748087978,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759742994536.4,
+          "waterLevel": 80,
+          "lastWateredAt": 1759748087978,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759742994536.4,
+          "waterLevel": 80,
+          "lastWateredAt": 1759748087978,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759742994536.4,
+          "waterLevel": 80,
+          "lastWateredAt": 1759748087978,
+          "status": "Đất tốt",
+          "fertilized": [
+            "SUPER_FERTILIZER"
+          ]
+        }
+      ]
+    },
+    "alotuikongu": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821315451,
+          "waterLevel": 80,
+          "lastWateredAt": 1759821415248,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821329118,
+          "waterLevel": 90,
+          "lastWateredAt": 1759825481193,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821339732,
+          "waterLevel": 90,
+          "lastWateredAt": 1759825495245,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821348425,
+          "waterLevel": 90,
+          "lastWateredAt": 1759825502575,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821358210,
+          "waterLevel": 90,
+          "lastWateredAt": 1759825512489,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821367771,
+          "waterLevel": 90,
+          "lastWateredAt": 1759825521827,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "XOAI",
+          "plantedAt": 1759821397064,
+          "waterLevel": 80,
+          "lastWateredAt": 1759821188396,
+          "status": "Đất tốt",
+          "fertilized": null
+        }
+      ]
+    },
+    "sg": {
+      "bag": {
+        "S1": 1,
+        "N1_TP": 30,
+        "W1": 90,
+        "SF1": 90
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 50,
+          "lastWateredAt": 1759824352468,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "moichoi125": {
+      "bag": {
+        "W1": 956,
+        "S1": 972,
+        "C1": 345,
+        "C1_TP": 16
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1760562114864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1760562114864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1760562114864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 70,
+          "lastWateredAt": 1760562114864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 90,
+          "lastWateredAt": 1760569314864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 90,
+          "lastWateredAt": 1760569314864,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 90,
+          "lastWateredAt": 1760569314865,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 90,
+          "lastWateredAt": 1760569314865,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "minoru": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759772814996,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759772814996,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759772814996,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759772814996,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "datnguyen": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820445265,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820445265,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820445265,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820445265,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "jklpokkkii": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820731111,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820731111,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820731111,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759820731111,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "baokhang": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759832916120,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759832916120,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759832916120,
+          "status": "Khô cằn",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 0,
+          "lastWateredAt": 1759832916120,
+          "status": "Khô cằn",
+          "fertilized": []
+        }
+      ]
+    },
+    "DmeDang": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759846151732,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759846151732,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759846151732,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759846151732,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "hira": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759905608819,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759905608819,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759905608819,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759905608819,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "dien": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759919258176,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759919258176,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759919258176,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1759919258176,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "binh": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760071992977,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760071992977,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760071992977,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760071992977,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "Atan": {
+      "bag": {},
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760102175808,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760102175808,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760102175808,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760102175808,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "anhtadepzai": {
+      "bag": {
+        "X1": 1,
+        "H3": 2
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760176616457,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760176616457,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760176616457,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 100,
+          "lastWateredAt": 1760176616457,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "taolaman5828": {
+      "bag": {
+        "W1": 6,
+        "H3": 96,
+        "H3_TP": 4
+      },
+      "plots": [
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 80,
+          "lastWateredAt": 1760620185356,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 80,
+          "lastWateredAt": 1760620185356,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 80,
+          "lastWateredAt": 1760620185356,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": null,
+          "plantedAt": null,
+          "waterLevel": 80,
+          "lastWateredAt": 1760620185356,
+          "status": "Đất tốt",
+          "fertilized": []
+        }
+      ]
+    },
+    "undefined": {
+      "bag": {
+        "H3": 1,
+        "H3_TP": 4,
+        "W1": 95,
+        "S1": 95
+      },
+      "plots": [
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760703108476,
+          "waterLevel": 70,
+          "lastWateredAt": 1760692270294,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760703108476,
+          "waterLevel": 70,
+          "lastWateredAt": 1760692270294,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760703108476,
+          "waterLevel": 70,
+          "lastWateredAt": 1760692270294,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760703108476,
+          "waterLevel": 70,
+          "lastWateredAt": 1760692270294,
+          "status": "Đất tốt",
+          "fertilized": []
+        },
+        {
+          "crop": "HOATULIP",
+          "plantedAt": 1760703108476,
+          "waterLevel": 70,
+          "lastWateredAt": 1760692281616,
+          "status": "Đất tốt",
+          "fertilized": null
+        }
+      ]
+    }
+  }
+}

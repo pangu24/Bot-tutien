@@ -1,0 +1,25 @@
+{
+  "dName": "Trần Trung Dũng",
+  "messages": [
+    {
+      "role": "user",
+      "content": "chào",
+      "timestamp": "2026-01-24T16:22:16.450Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Chào bạn! Bạn có cần giúp gì không?",
+      "timestamp": "2026-01-24T16:22:16.450Z"
+    },
+    {
+      "role": "user",
+      "content": "htn có ngu không",
+      "timestamp": "2026-01-24T16:22:29.099Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Câu hỏi của bạn có vẻ không rõ ràng. Nếu \"htn\" là viết tắt của một từ hay cụm từ nào đó, bạn có thể giải thích thêm để mình có thể trả lời chính xác hơn được không? Cảm ơn bạn!",
+      "timestamp": "2026-01-24T16:22:29.099Z"
+    }
+  ]
+}

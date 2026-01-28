@@ -1,0 +1,15 @@
+{
+  "dName": "Nguyễn Quang Linh",
+  "messages": [
+    {
+      "role": "user",
+      "content": "đếm từ 1 đến 1 triệu",
+      "timestamp": "2025-10-17T14:42:20.767Z"
+    },
+    {
+      "role": "assistant",
+      "content": "Đếm từ 1 đến 1 triệu sẽ rất dài, nhưng tôi có thể giúp bạn với một số ví dụ. Dưới đây là cách đếm từ 1 đến 10 và sau đó nhấn mạnh đến 1 triệu:\n\n1, 2, 3, 4, 5, 6, 7, 8, 9, 10, ...\n\nĐể đến 1 triệu, bạn sẽ tiếp tục như vậy, tăng dần số lên.",
+      "timestamp": "2025-10-17T14:42:20.767Z"
+    }
+  ]
+}
